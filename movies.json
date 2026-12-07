@@ -1,6 +1,3 @@
-Segue o JSON completo com a sintaxe corrigida e os `;` removidos dos valores de `poster`:
-
-```json
 [
   {
     "genre": "Drama",
@@ -367,4 +364,3 @@ Segue o JSON completo com a sintaxe corrigida e os `;` removidos dos valores de 
     ]
   }
 ]
-```
